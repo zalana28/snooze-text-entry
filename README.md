@@ -1,7 +1,9 @@
 # The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze
 
-![rank](https://make.fun/badge/zalana28/snooze-text-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/snooze-text-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
+![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/zalana28/snooze-text-entry/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/zalana28/snooze-text-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31
 
